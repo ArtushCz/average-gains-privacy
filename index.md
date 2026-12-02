@@ -1,61 +1,53 @@
 # Privacy Policy for Average Gains
-**Last updated:** December 2, 2026
 
-This Privacy Policy describes how **Přemysl Novák** ("we", "us", or "our") handles your information when you use the **Average Gains** mobile application (the "App").
+Updated December 2, 2026.
 
-## 1. Data Collection and Storage
-We respect your privacy. **Average Gains** is designed as an offline-first application:
-* **Workout & Body Data:** Your workout logs, exercise history, body weight, waist measurements, progress photos, and custom plans are stored **locally on your device**. We do not upload, view, or store your personal fitness data or photos on our own external servers.
-* **Backups:** If you choose to export or back up your data, those files remain under your direct control on your device or your personal cloud storage.
+Přemysl Novák operates Average Gains, an Android app for tracking workouts and body measurements. Contact [average.gains.app@gmail.com](mailto:average.gains.app@gmail.com) with questions about the app or your data.
 
-## 2. Google Health Connect Integration
-If you choose to connect **Average Gains** with **Google Health Connect**, the App may request permissions to read and/or write specific health and fitness data (such as workout sessions, calories burned, and body weight).
-* **Purpose:** This data is used solely to display your fitness progress inside the App and to sync your completed workouts with your Health Connect profile.
-* **Strict Privacy Compliance:** The use of information received from Health Connect adheres to the **Health Connect Permissions Policy**, including the **Limited Use requirements**. We **never** sell your Health Connect data, use it for advertising, or share it with third parties.
-* **Control:** You can revoke Health Connect permissions at any time through your device's Android Settings or inside the Health Connect app.
+## Data on your device
 
-## 3. In-App Purchases & Third-Party Services
-* **Google Play Billing:** One-time purchases (unlocking the full version) are processed securely by **Google Play**. We do not collect or have access to your credit card numbers or billing details.
-* **Diagnostics (Optional/System):** Basic anonymous crash reports may be collected via Google Play Console to help us fix bugs and improve app stability.
+Average Gains works without an account. It stores the information you enter in app storage on your device. This can include your name, age, sex, height, weight and goals, your gym equipment, plans, workout history and notes, waist measurements, and progress photos. The app uses this information to track your training, calculate recommendations, and display your progress. When you select a progress photo through Android, the app keeps a local copy and uses the capture date if available. The app has no developer-operated server for this information, advertising SDK, analytics SDK, or in-app purchases in this version.
 
-## 4. Data Retention and Deletion
-Since your workout data and progress photos are stored locally on your device, you have full control over them. You can delete individual entries inside the App at any time, or delete all app data permanently by clearing the App's storage in your Android device settings or uninstalling the App.
+## Optional Android Health Connect integration
 
-## 5. Children's Privacy
-The App is not intended for children under the age of 13. We do not knowingly collect personal information from children.
+You choose whether to enable Health Connect and which permissions to grant. With the corresponding permission, Average Gains reads step totals, sleep duration and body-weight measurements for the Overview screen. Imported values stay separate from the local measurement log. Current readings may be cached privately on the device. Disabling the connection or removing read permissions clears the associated cache when the app refreshes the connection.
 
-## 6. Contact Us
-If you have any questions about this Privacy Policy or your data, please contact us at:
-**Email:** prem.novak@gmail.com
+A separate weight-sync switch and write permission allow the app to send body-weight entries you log in Average Gains to Health Connect. The app does not write workout sessions, calories, steps or sleep to Health Connect. Health Connect data is not sold, used for advertising or included in Average Gains exports and share cards. Other apps can access data stored in Health Connect according to permissions you grant them in Android. You can turn off sync in Average Gains, revoke permissions in Android, and manage or delete existing Health Connect entries in Android’s Health Connect settings. Turning off sync does not remove entries already written.
+
+## Backups and sharing
+
+The app keeps up to three recent local restore points. You can export a JSON backup, including progress photos, or CSV files for workouts and measurements to a location you choose through Android. Imported backups are read from the location you select. Android may separately back up or transfer eligible app data depending on your device settings. Health Connect preferences and its private cache are excluded from Android backup.
+
+When you choose to share a saved workout or training plan, Android passes the generated image or plan file to the destination you select. A workout card can include weight lifted, workout duration, work-set count, new personal bests and new achievements. Progress photos are not included in the workout card. A cloud storage or social app handles copies sent to it under its own terms.
+
+## Retention and deletion
+
+Local entries remain on your device until removed. Use the delete controls where available, or clear Average Gains storage in Android settings to remove all local app data. Manage copies separately in your Android backup, Health Connect, storage location or receiving app. The app is not intended for children under 13.
 
 ---
 
-# Zásady ochrany osobních údajů pro aplikaci Average Gains
-**Poslední aktualizace:** 2. prosince 2026
+# Zásady ochrany osobních údajů pro Average Gains
 
-Tyto Zásady ochrany osobních údajů popisují, jak **Přemysl Novák** („my“ nebo „nás“) nakládá s vašimi údaji při používání mobilní aplikace **Average Gains** („Aplikace“).
+Aktualizováno 2. prosince 2026.
 
-## 1. Sběr a ukládání dat
-Respektujeme vaše soukromí. Aplikace **Average Gains** funguje primárně lokálně ve vašem zařízení:
-* **Tréninková a tělesná data:** Záznamy tréninků, historie cviků, tělesná hmotnost, obvod pasu, progresové fotky a vlastní plány jsou ukládány **výhradně lokálně ve vašem telefonu**. Vaše osobní fitness data ani fotografie nenahráváme na žádné vlastní externí servery a nemáme k nim přístup.
-* **Zálohy:** Pokud se rozhodnete svá data exportovat nebo zálohovat, soubory zůstávají plně pod vaší kontrolou ve vašem zařízení nebo na vašem osobním cloudovém úložišti.
+Aplikaci Average Gains pro Android provozuje Přemysl Novák. Slouží ke sledování tréninků a tělesných měření. S dotazy k aplikaci nebo údajům se můžete obrátit na [average.gains.app@gmail.com](mailto:average.gains.app@gmail.com).
 
-## 2. Propojení se službou Google Health Connect
-Pokud se rozhodnete propojit aplikaci **Average Gains** se službou **Google Health Connect**, může Aplikace požádat o oprávnění ke čtení a/nebo zápisu konkrétních zdravotních a fitness údajů (např. záznamy o tréninku, spálené kalorie a tělesná hmotnost).
-* **Účel:** Tato data slouží výhradně k zobrazení vašeho pokroku v Aplikaci a k synchronizaci dokončených tréninků s vaším profilem Health Connect.
-* **Přísná ochrana soukromí:** Nakládání s informacemi získanými ze služby Health Connect se plně řídí zásadami oprávnění služby Health Connect (Health Connect Permissions Policy), včetně požadavků na omezené použití (Limited Use). Vaše data z Health Connect **nikdy neprodáváme**, nepoužíváme je pro reklamní účely ani je nesdílíme se třetími stranami.
-* **Kontrola:** Oprávnění pro Health Connect můžete kdykoliv odvolat v nastavení vašeho zařízení Android nebo přímo v aplikaci Health Connect.
+## Údaje v zařízení
 
-## 3. Nákupy v aplikaci a služby třetích stran
-* **Google Play Billing:** Jednorázové nákupy (odemčení plné verze) jsou bezpečně zpracovávány prostřednictvím služby **Google Play**. Neshromažďujeme žádné údaje o vaší platební kartě ani fakturační údaje a nemáme k nim přístup.
-* **Diagnostika chyb:** Prostřednictvím služby Google Play Console mohou být shromažďována základní anonymní hlášení o pádech aplikace za účelem opravy chyb a zlepšení stability.
+Average Gains funguje bez účtu. Zadané údaje ukládá do úložiště aplikace ve vašem zařízení. Může jít o jméno, věk, pohlaví, výšku, hmotnost a cíle, vybavení posilovny, plány, historii tréninků, poznámky, obvod pasu a progresové fotky. Aplikace z těchto údajů sleduje trénink, počítá doporučení a zobrazuje pokrok. Když přes Android vyberete fotku, aplikace uloží místní kopii a použije datum pořízení, pokud je dostupné. V této verzi aplikace pro tento účel nepoužívá server provozovatele a neobsahuje reklamní ani analytické SDK ani nákupy v aplikaci.
 
-## 4. Uchovávání a smazání dat
-Jelikož jsou všechna vaše tréninková data a fotografie uložena lokálně ve vašem zařízení, máte nad nimi plnou kontrolu. Jednotlivé záznamy můžete kdykoliv smazat přímo v Aplikaci. Veškerá data můžete trvale odstranit vymazáním úložiště aplikace v nastavení systému Android nebo odinstalováním Aplikace.
+## Volitelné propojení s Android Health Connect
 
-## 5. Ochrana soukromí dětí
-Aplikace není určena dětem mladším 13 let a vědomě od nich neshromažďujeme žádné osobní údaje.
+Sami rozhodujete, zda zapnete Health Connect a jaká oprávnění udělíte. S příslušným oprávněním Average Gains čte součty kroků, délku spánku a měření tělesné hmotnosti pro obrazovku Přehled. Importované hodnoty zůstávají oddělené od místního deníku měření. Aktuální hodnoty mohou být dočasně uloženy v interním úložišti aplikace. Po vypnutí propojení nebo odebrání oprávnění aplikace při obnovení propojení příslušná dočasná data odstraní.
 
-## 6. Kontaktujte nás
-Máte-li jakékoliv dotazy ohledně těchto Zásad ochrany osobních údajů, kontaktujte nás na adrese:
-**E-mail:** prem.novak@gmail.com
+Po zapnutí samostatné synchronizace a udělení oprávnění k zápisu může aplikace odesílat do Health Connect váhu zaznamenanou v Average Gains. Aplikace tam nezapisuje tréninky, kalorie, kroky ani spánek. Údaje z Health Connect neprodáváme, nepoužíváme k reklamě a nezahrnujeme je do exportů ani kartiček ke sdílení. Ostatní aplikace mohou získat přístup k údajům uloženým v Health Connect podle oprávnění, která jim udělíte v Androidu. Synchronizaci můžete vypnout v Average Gains, oprávnění odebrat v Androidu a dosavadní záznamy spravovat nebo smazat v nastavení Health Connect. Vypnutí synchronizace dříve zapsaná měření nesmaže.
+
+## Zálohy a sdílení
+
+Aplikace uchovává až tři poslední místní body obnovy. Zálohu JSON včetně progresových fotek nebo export tréninků a měření do CSV můžete přes Android uložit na místo podle vlastního výběru. Při obnově aplikace načte soubor, který vyberete. Android může podle nastavení zařízení samostatně zálohovat nebo přenášet způsobilá data aplikace. Nastavení Health Connect a jeho interní dočasná data jsou z této zálohy vyloučeny.
+
+Při sdílení uloženého tréninku nebo plánu předá Android obrázek či soubor cíli, který vyberete. Kartička může obsahovat nazvedanou váhu, délku tréninku, počet pracovních sérií, nové osobní rekordy a odznaky. Kartička neobsahuje progresové fotky. Cloudové úložiště nebo sociální aplikace nakládá s předanou kopií podle vlastních podmínek.
+
+## Uchovávání a mazání
+
+Místní záznamy zůstávají v zařízení, dokud je neodstraníte. Použijte možnosti mazání tam, kde jsou dostupné, nebo vymažte úložiště Average Gains v nastavení Androidu a odstraníte všechna místní data aplikace. Kopie v záloze Androidu, v Health Connect, na zvoleném úložišti nebo v cílové aplikaci spravujete samostatně. Aplikace není určena dětem mladším 13 let.
