@@ -1,77 +1,97 @@
 # Terms of Use for Average Gains
-**Last updated:**  December 2, 2026
 
-Please read these Terms of Use ("Terms") carefully before using the **Average Gains** mobile application (the "App") operated by **[Tvé jméno nebo název vývojáře]** ("we", "us", or "our"). By downloading, accessing, or using the App, you agree to be bound by these Terms.
+Updated December 4, 2026.
 
-## 1. Medical & Fitness Disclaimer (Important)
-* **Not Medical Advice:** The workouts, weight recommendations, exercise instructions, and daily calorie estimates provided by **Average Gains** are for informational and educational purposes only. They do not constitute medical advice, diagnosis, or treatment.
-* **Assumption of Risk:** Strength training and physical exercise carry an inherent risk of physical injury. Before starting any new workout program or nutrition plan, you should consult with a qualified physician or healthcare professional.
-* **No Liability:** You voluntarily assume all risks associated with using the App. We are not responsible for any injuries, health issues, or damages resulting from your use of the App or reliance on its automated weight and nutrition suggestions.
+## 1. Provider and scope
 
-## 2. License and Permitted Use
-We grant you a personal, non-exclusive, non-transferable, revocable license to use **Average Gains** for your personal, non-commercial fitness tracking. You agree not to reverse-engineer, decompile, modify, or redistribute the App or its source code.
+Average Gains is an Android app (package `cz.averagegains.app`) provided by Přemysl Novák. Contact [average.gains.app@gmail.com](mailto:average.gains.app@gmail.com) for support and complaints. These terms cover use of the app and its paid unlock. The seller for a specific transaction and the price are shown during Google Play checkout and in the order confirmation.
 
-## 3. Free Trial & One-Time Purchase (In-App Purchase)
-* **Free Access:** New users may log up to **7 completed workouts** free of charge to evaluate the App.
-* **Lifetime Unlock:** Continued workout logging beyond the free limit requires a **one-time in-app purchase** (displayed at the current price in your local currency on Google Play). There are no recurring subscriptions or hidden fees.
-* **Payments & Refunds:** All payments are processed securely through **Google Play**. Refunds are subject to Google Play’s standard refund policies.
-* **Restoring Purchases:** Your one-time purchase is linked to your Google Account and can be restored on new or reset Android devices using the same Google Account.
+## 2. Free use and one-time unlock
 
-## 4. User Data and Backups
-Your workout logs, body measurements, and progress photos are stored **locally on your device**. You are solely responsible for maintaining backups of your data (using the App's export feature or device backups). We are not liable for any loss of data caused by device damage, loss, or uninstallation of the App.
+The app is free to download and lets you save unlimited workouts without an account. The ad-free trial includes supersets, drop sets, full backup and restore, and measurement CSV export through your fourth saved workout with at least one completed working set. After the trial, the free version lets you create custom plans up to a limit of three. Existing plans and workout history remain available, and new workouts use regular sets. In builds with advertising enabled, an ad may appear after saving a qualifying workout. Deleting a workout from your history does not restart the trial.
 
-## 5. Intellectual Property
-All content, features, design, mascot graphics, logos, and software code within **Average Gains** are the exclusive property of **[Tvé jméno nebo název vývojáře]** and are protected by copyright and intellectual property laws.
+The one-time PRO purchase removes ads and unlocks more custom plans, supersets, drop sets, full backup and restore, measurement CSV export, automatic local backups, and plan sharing. Workout CSV export remains available in the free version. Google Play shows the price in your currency before confirmation. PRO access continues without a subscription or renewal after Google Play confirms payment. A pending payment must complete first. After reinstalling or on another compatible device, use the same Google Play account and select **Restore purchase** in Purchase options. Verification or restoration may require internet access. A refund or valid revocation may remove paid access.
 
-## 6. Disclaimer of Warranties & Limitation of Liability
-The App is provided on an **"AS IS"** and **"AS AVAILABLE"** basis without warranties of any kind. To the maximum extent permitted by applicable law, **[Tvé jméno nebo název vývojáře]** shall not be liable for any indirect, incidental, or consequential damages arising out of your use or inability to use the App.
+The app requires Android 10 or later. Workout features work offline. Optional Health Connect integration depends on your device, Android version and permissions. Restoring a purchase restores the unlock. Use a separate app backup to transfer your workout history.
 
-## 7. Governing Law
-These Terms shall be governed by and construed in accordance with the laws of the **Czech Republic**, without regard to its conflict of law provisions.
+## 3. Complaints, updates and refunds
 
-## 8. Changes to These Terms
-We reserve the right to update these Terms from time to time. Continued use of the App after changes are posted constitutes your acceptance of the revised Terms.
+If paid access fails to unlock or the app is defective, contact support with a description, device model, app version and, where relevant, your Google Play order number. Please keep passwords and payment details private. We will acknowledge your complaint and handle it under applicable law.
 
-## 9. Contact Us
-If you have any questions regarding these Terms, please contact us at:
-**Email:** [average.gains.app@gmail.com]
+Where provided by law, consumers may request supply or a free remedy for a defect. If a remedy is unavailable, delayed beyond a reasonable time, or other statutory conditions apply, consumers may be entitled to a proportionate price reduction or to end the contract. We provide updates needed to keep the app in conformity with the contract for the period and to the extent required by applicable law.
+
+If you have a statutory right to withdraw from a distance contract, you can generally exercise it within 14 days of entering into the contract. For paid digital content supplied immediately, that right can end only when statutory conditions are met, including prior express consent, acknowledgment that the right will be lost, and provision of the required confirmation. Remedies for defects remain available.
+
+You can request a refund through Google Play. You may assert a statutory claim with the seller identified on your receipt. If the app provider is the seller, send a clear withdrawal statement to the contact above. [Google Play refunds in the EEA and UK](https://support.google.com/googleplay/answer/15575720?hl=en)
+
+**Model withdrawal notice.** I hereby give notice that I withdraw from my contract for the one-time Average Gains unlock. Order date [date], order number [number], name and address [details], date of notice [date], signature [only if submitted on paper].
+
+## 4. Use, health and liability
+
+You may use the app for your own training and export or share your records using its features. Respect third-party rights in any content you add or share. Distributing modified copies of the app or interfering with its licensing or payment mechanisms without authorization is prohibited to the extent permitted by applicable law.
+
+Suggested weights, workout plans and nutrition estimates are for general information and planning. Results depend on your inputs and individual circumstances. The app does not provide medical diagnosis or treatment. Consult a qualified healthcare professional for advice on diagnosis, treatment or exercise when you have a health concern. Choose loads and technique appropriate to your ability.
+
+Liability is governed by applicable law. These terms preserve mandatory consumer rights and any liability that cannot lawfully be excluded or limited, including liability for personal injury, intentional misconduct or gross negligence where the law requires it.
+
+## 5. Feedback
+
+You can send optional feedback from Settings. Closed test builds also provide the form on the Overview screen. We use feedback to evaluate suggestions and improve the app. Please leave out personal or health information. The privacy policy explains delivery through Web3Forms and the related data processing. Use the email address above for complaints or support requests.
+
+## 6. Data, changes and disputes
+
+Workout history is stored primarily on your device. You can export a backup before switching devices or clearing app storage. The [Average Gains privacy policy](https://artushcz.github.io/average-gains-privacy/) describes data handling, backups and optional Health Connect integration.
+
+We publish revised terms with their effective date. A revision alone does not remove paid access or rights from a previous purchase. Any changes to paid functionality remain subject to the contract and applicable law.
+
+If you cannot resolve a dispute with the provider directly, you may apply to the Czech Trade Inspection Authority for alternative dispute resolution where applicable. Contact adr@coi.gov.cz. Submit the application within one year of first raising the claim with the trader. Your right to go to a competent court and the mandatory protections of your country of habitual residence remain available. [Czech Trade Inspection Authority dispute resolution](https://coi.gov.cz/informace-o-adr/)
 
 ---
 
 # Smluvní podmínky (Podmínky použití) aplikace Average Gains
-**Poslední aktualizace:** 2. prosince 2026
 
-Před používáním mobilní aplikace **Average Gains** („Aplikace“), kterou provozuje **[Tvé jméno nebo název vývojáře]** („my“ nebo „nás“), si prosím pečlivě přečtěte tyto Smluvní podmínky („Podmínky“). Stažením nebo používáním Aplikace vyjadřujete souhlas s těmito Podmínkami.
+Aktualizováno 4. prosince 2026.
 
-## 1. Zdravotní vyloučení odpovědnosti (Důležité)
-* **Nejedná se o lékařskou radu:** Tréninkové plány, doporučení vah, popisy cviků a odhady denního kalorického příjmu v aplikaci **Average Gains** slouží výhradně pro informační a vzdělávací účely. Nenahrazují odbornou lékařskou péči, diagnózu ani doporučení lékaře.
-* **Převzetí rizika:** Silový trénink a fyzická aktivita nesou přirozené riziko zranění. Před zahájením jakéhokoliv nového tréninkového nebo výživového programu se poraďte se svým lékařem.
-* **Vyloučení odpovědnosti:** Aplikaci používáte dobrovolně a na vlastní nebezpečí. Neneseme žádnou odpovědnost za případná zranění, zdravotní komplikace nebo škody vzniklé v důsledku používání Aplikace nebo spoléhání se na její automatická doporučení.
+## 1. Poskytovatel a rozsah
 
-## 2. Licence a povolené užití
-Udělujeme vám osobní, nevýhradní, nepřevoditelnou a odvolatelnou licenci k používání aplikace **Average Gains** pro vaše osobní, nekomerční účely. Zavazujete se, že nebudete Aplikaci zpětně analyzovat (reverse-engineering), dekompilovat, upravovat ani neoprávněně šířit.
+Average Gains je aplikace pro Android (balíček `cz.averagegains.app`). Poskytovatelem aplikace je Přemysl Novák. Podporu a reklamace přijímáme na [average.gains.app@gmail.com](mailto:average.gains.app@gmail.com). Tyto podmínky se vztahují na používání aplikace a její placené odemčení. Údaje o prodávajícím konkrétní transakce a cena jsou uvedeny při nákupu v Google Play a v potvrzení objednávky.
 
-## 3. Bezplatné vyzkoušení a jednorázový nákup
-* **Bezplatný přístup:** Noví uživatelé mohou zdarma zaznamenat až **7 dokončených tréninků**, aby si Aplikaci vyzkoušeli.
-* **Doživotní odemčení:** Další záznam tréninků po vyčerpání bezplatného limitu vyžaduje **jednorázový nákup v aplikaci** (za aktuální cenu zobrazenou ve vaší měně na Google Play). Aplikace neobsahuje žádné opakované předplatné ani skryté poplatky.
-* **Platby a vrácení peněz:** Veškeré platby zpracovává bezpečně služba **Google Play**. Případné vrácení peněz (refundace) se řídí standardními pravidly služby Google Play.
-* **Obnovení nákupu:** Váš jednorázový nákup je vázán na váš účet Google a lze jej obnovit na novém nebo obnoveném zařízení Android po přihlášení ke stejnému účtu Google.
+## 2. Bezplatná verze a jednorázové odemčení
 
-## 4. Uživatelská data a zálohování
-Záznamy tréninků, tělesné míry a progresové fotografie jsou ukládány **lokálně ve vašem zařízení**. Za pravidelné zálohování svých dat (pomocí funkce exportu v Aplikaci nebo zálohy zařízení) nesete výhradní odpovědnost vy. Neneseme odpovědnost za ztrátu dat způsobenou poškozením zařízení, jeho ztrátou nebo odinstalováním Aplikace.
+Aplikaci lze stáhnout zdarma a bez registrace v ní lze ukládat neomezený počet tréninků. Zkušební období bez reklam zahrnuje supersérie, shazované série, úplné zálohování a obnovu a export měření do CSV až do čtvrtého uloženého tréninku s alespoň jednou odcvičenou pracovní sérií včetně. Po zkušebním období umožňuje bezplatná verze vytvářet vlastní plány do limitu tří. Stávající plány a tréninková historie zůstávají dostupné a nové tréninky používají běžné série. V sestavení se zapnutými reklamami se po uložení dalšího tréninku s pracovní sérií může zobrazit reklama. Vymazání tréninku z historie znovu nezpřístupní zkušební období.
 
-## 5. Duševní vlastnictví
-Veškerý obsah, funkce, design, grafika maskota, loga a zdrojový kód aplikace **Average Gains** jsou výhradním vlastnictvím **[Tvé jméno nebo název vývojáře]** a jsou chráněny autorským právem.
+Jednorázový nákup PRO odstraňuje reklamy a zpřístupňuje další vlastní plány, supersérie, shazované série, úplné zálohování a obnovu, export měření do CSV, automatické místní zálohy a sdílení plánů. Export tréninků do CSV zůstává dostupný v bezplatné verzi. Cena ve vaší měně se zobrazí v Google Play před potvrzením. Po potvrzení platby službou Google Play zůstává přístup PRO aktivní bez předplatného nebo obnovování platby. Při čekající platbě se přístup odemkne po jejím potvrzení. Po reinstalaci nebo na jiném kompatibilním zařízení použijte stejný účet Google Play a v možnostech nákupu zvolte **Obnovit nákup**. Ověření nebo obnovení nákupu může vyžadovat připojení. Při vrácení platby či platném odvolání nákupu může placené odemčení zaniknout.
 
-## 6. Omezení záruk a odpovědnosti
-Aplikace je poskytována **„TAK, JAK JE“ (AS IS)** bez jakýchkoliv výslovných či předpokládaných záruk. V maximálním rozsahu povoleném platnými právními předpisy nenese **[Tvé jméno nebo název vývojáře]** odpovědnost za žádné nepřímé či následné škody vzniklé v souvislosti s používáním nebo nemožností používat Aplikaci.
+Aplikace vyžaduje Android 10 nebo novější. Tréninkové funkce lze používat offline. Dostupnost volitelného propojení s Health Connect závisí na zařízení, verzi Androidu a udělených oprávněních. Obnovení nákupu obnovuje odemčení. K přenesení své historie použijte samostatnou zálohu aplikace.
 
-## 7. Rozhodné právo
-Tyto Podmínky se řídí právním řádem **České republiky**.
+## 3. Reklamace, aktualizace a vrácení peněz
 
-## 8. Změny podmínek
-Vyhrazujeme si právo tyto Podmínky v budoucnu aktualizovat. Dalším používáním Aplikace po zveřejnění změn vyjadřujete souhlas s jejich aktualizovaným zněním.
+Pokud se zakoupená funkce neodemkne nebo aplikace vykazuje vadu, napište na kontakt podpory. Uveďte popis potíží, model zařízení, verzi aplikace a u placeného nákupu případně číslo objednávky Google Play. Platební údaje ani heslo neposílejte. Přijetí reklamace potvrdíme a vyřídíme ji podle příslušných právních předpisů.
 
-## 9. Kontaktujte nás
-Máte-li jakékoliv dotazy k těmto Smluvním podmínkám, kontaktujte nás na adrese:
-**E-mail:** [average.gains.app@gmail.com]
+Spotřebitel může za zákonných podmínek požadovat dodání nebo bezplatné odstranění vady. Pokud náprava není možná, nepřijde v přiměřené době nebo jsou splněny jiné zákonné podmínky, může spotřebitel požadovat přiměřenou slevu nebo od smlouvy odstoupit. Poskytujeme aktualizace potřebné k tomu, aby aplikace zůstala v souladu se smlouvou, v rozsahu a po dobu stanovenou příslušnými předpisy.
+
+Pokud máte ze zákona právo odstoupit od smlouvy uzavřené na dálku, můžete ho zpravidla využít do 14 dnů od uzavření smlouvy. U okamžitě zpřístupněného placeného digitálního obsahu může právo zaniknout, jen pokud jsou splněny zákonné podmínky, včetně předchozího výslovného souhlasu, potvrzení, že tím právo ztrácíte, a poskytnutí předepsaného potvrzení. Práva z vadného plnění zůstávají zachována.
+
+O vrácení platby můžete požádat podle postupu Google Play. Pro uplatnění zákonného nároku se můžete obrátit na prodávajícího uvedeného na potvrzení objednávky. Je-li prodávajícím poskytovatel aplikace, můžete mu odstoupení poslat na kontakt výše. Stačí jednoznačné prohlášení. [Vrácení plateb v Google Play v EHP a Spojeném království](https://support.google.com/googleplay/answer/15575720?hl=cs)
+
+**Vzor odstoupení.** Tímto oznamuji, že odstupuji od smlouvy o jednorázovém odemčení aplikace Average Gains. Datum objednávky [datum], číslo objednávky [číslo], jméno a adresa [údaje], datum oznámení [datum], podpis [pouze při podání na papíře].
+
+## 4. Používání aplikace, zdraví a odpovědnost
+
+Aplikaci smíte používat pro vlastní trénink a exportovat nebo sdílet vlastní záznamy prostřednictvím jejích funkcí. Respektujte práva třetích osob k obsahu, který do aplikace vkládáte nebo sdílíte. Rozšiřování upravených kopií aplikace a neoprávněné zásahy do jejího licenčního nebo platebního mechanismu jsou zakázány v rozsahu, v jakém to příslušné právo dovoluje.
+
+Doporučené váhy, tréninkové plány a výživové výpočty slouží k obecnému informování a plánování. Výsledky závisí na vstupních údajích a individuálních podmínkách. Aplikace neposkytuje zdravotní diagnózu ani léčbu. S otázkami k diagnóze, léčbě nebo vhodnosti tréninku při zdravotních obtížích se obraťte na kvalifikovaného zdravotníka. Zvolte zátěž a techniku odpovídající svým schopnostem.
+
+Za újmu odpovídáme podle příslušného práva. Tyto podmínky neomezují žádná práva spotřebitele ani odpovědnost v rozsahu, v jakém ji nelze smluvně vyloučit nebo omezit, včetně odpovědnosti za újmu na zdraví, úmysl nebo hrubou nedbalost tam, kde to vyžaduje zákon.
+
+## 5. Zpětná vazba
+
+Zpětnou vazbu můžete dobrovolně poslat z Nastavení. V uzavřeném testu je formulář dostupný i z Přehledu. Zprávu použijeme k posouzení připomínek a zlepšování aplikace. Prosíme, neuvádějte osobní ani zdravotní údaje. Způsob doručení přes Web3Forms a související zpracování popisují zásady ochrany osobních údajů. Pro reklamace nebo žádosti o podporu použijte kontaktní e-mail uvedený výše.
+
+## 6. Údaje, změny a spory
+
+Tréninková historie se ukládá převážně v zařízení. Před výměnou zařízení nebo vymazáním jeho úložiště si můžete vytvořit export zálohy. Zpracování údajů, zálohování a volitelné propojení s Health Connect popisují [zásady ochrany soukromí](https://artushcz.github.io/average-gains-privacy/).
+
+Nová znění podmínek zveřejníme s datem účinnosti. Změny podmínek samy o sobě neodebírají již zakoupený přístup ani práva z dřívějšího nákupu. Případné změny placené funkce se řídí smlouvou a příslušnými právními předpisy.
+
+Pokud se spor s poskytovatelem nepodaří vyřešit přímo, může spotřebitel v příslušném případě navrhnout mimosoudní řešení u České obchodní inspekce, e-mail adr@coi.gov.cz. Návrh se podává do jednoho roku od prvního uplatnění nároku u podnikatele. Právo obrátit se na příslušný soud a závazná ochrana v zemi obvyklého bydliště spotřebitele zůstávají zachovány. [Mimosoudní řešení sporů u ČOI](https://coi.gov.cz/informace-o-adr/)
