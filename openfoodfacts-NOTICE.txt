@@ -1,0 +1,10 @@
+openfoodfacts-cz-v1.tsv is a curated Czech-market extract of Open Food Facts.
+Database by Open Food Facts and its contributors, https://world.openfoodfacts.org/
+Licensed under the Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+A copy of the license accompanies this extract in ODbL-1.0.txt.
+The accompanying translated names in openfoodfacts-cz-names-v1.tsv are also
+part of this ODbL 1.0 extract.
+
+The extract retains product barcodes, Czech display names, selected search aliases
+and nutrition values for 100 g as sold. See docs/DATA_MODEL.md and
+scripts/import_openfoodfacts_cz.py for the selection and conversion rules.
