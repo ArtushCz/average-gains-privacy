@@ -1,6 +1,6 @@
 # Privacy Policy for Average Gains
 
-Updated December 4, 2026.
+Updated December 6, 2026.
 
 Přemysl Novák operates Average Gains, an Android app for tracking workouts and body measurements. Contact [average.gains.app@gmail.com](mailto:average.gains.app@gmail.com) with questions about the app or your data.
 
@@ -42,7 +42,7 @@ Local entries remain on your device until removed. Use the delete controls where
 
 # Zásady ochrany osobních údajů pro Average Gains
 
-Aktualizováno 4. prosince 2026.
+Aktualizováno 6. prosince 2026.
 
 Aplikaci Average Gains pro Android provozuje Přemysl Novák. Slouží ke sledování tréninků a tělesných měření. S dotazy k aplikaci nebo údajům se můžete obrátit na [average.gains.app@gmail.com](mailto:average.gains.app@gmail.com).
 
